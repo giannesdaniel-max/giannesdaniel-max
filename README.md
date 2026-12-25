@@ -8,8 +8,3 @@ Alongside my studies, I build practical Python tools for lab work, studying, and
 
 Tools I work with: Python, MATLAB, Microsoft Excel, UniSim (learning), Git, SQLite.
 
-
-
-
-
-
