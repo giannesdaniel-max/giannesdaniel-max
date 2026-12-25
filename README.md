@@ -1,16 +1,15 @@
-## Hi there 👋
+Hi, I'm Ioannis Daniil — a 4th-year Chemical Engineering student at Aristotle University of Thessaloniki (AUTH).
 
-<!--
-**giannesdaniel-max/giannesdaniel-max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Alongside my studies, I build practical Python tools for lab work, studying, and personal use:
 
-Here are some ideas to get you started:
+- [ChemEng Labs](https://github.com/giannesdaniel-max/project-1) — Streamlit web app for Chemical Engineering laboratory calculations, plots, and Word reports (Labs 2, 3, 5, 6, 7).
+- [StudyTracker](https://github.com/giannesdaniel-max/studytracker) — Desktop study tracker in Python (PySide6 + SQLite) with activity heatmaps, course progress, and exam tracking.
+- [Budget Animal](https://github.com/giannesdaniel-max/budgetanimal) — Local-first personal spending tracker in Python (Flet) with optional encryption, PIN lock, and CSV/JSON export.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tools I work with: Python, MATLAB, Microsoft Excel, UniSim (learning), Git, SQLite.
+
+
+
+
+
+
